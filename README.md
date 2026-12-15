@@ -4,7 +4,9 @@
 
 # Leo Alavi
 
-[![Typing SVG](https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=700&size=22&duration=2800&pause=700&color=6366F1&center=true&vCenter=true&width=860&lines=Software+Engineer+%E2%80%94+Full-Stack%2C+AI+%26+Cloud;Co-founder+%26+Developer+%E2%80%94+Syllabus+Sync;Next.js+%7C+TypeScript+%7C+Flutter+%7C+Dart+%7C+PyTorch;Astronomy+Open+Night+2026+%E2%80%94+Shipped+on+iOS+%26+web;Bachelor+of+IT+%E2%80%94+Macquarie+University%2C+2026;Open+to+Graduate+%26+Junior+Software+Roles)](https://git.io/typing-svg)
+**Software Engineer | Full-Stack, AI &amp; Cloud**
+
+[![Animated summary of Leo Alavi's role, tools, projects and degree](https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=700&size=20&duration=2800&pause=700&color=6366F1&center=true&vCenter=true&width=640&lines=Software+Engineer+%E2%80%94+Full-Stack%2C+AI+%26+Cloud;Co-Founder+%26+Developer+%E2%80%94+Syllabus+Sync;Next.js+%7C+TypeScript+%7C+Flutter+%7C+Python+%7C+PyTorch;Astronomy+Open+Night+2026+%E2%80%94+iOS+%26+Web;IT+Graduate+%E2%80%94+Macquarie+University%2C+2026;Open+to+Graduate+%26+Junior+Software+Roles)](https://git.io/typing-svg)
 
 </div>
 
@@ -20,7 +22,7 @@
 
 <br/>
 
-<img src="https://capsule-render.vercel.app/api?type=rect&color=0:0f172a,30:6366f1,60:22c55e,100:0f172a&height=2" width="100%"/>
+<img alt="" src="https://capsule-render.vercel.app/api?type=rect&color=0:0f172a,30:6366f1,60:22c55e,100:0f172a&height=2" width="100%"/>
 
 <br/>
 
@@ -35,17 +37,16 @@
 <tr>
 <td>
 <samp>
-🎓&nbsp;&nbsp;Bachelor of Information Technology, Macquarie University, 2026<br/>
+🎓&nbsp;&nbsp;Information Technology graduate, Macquarie University, 2026<br/>
 💻&nbsp;&nbsp;Software Engineer: full-stack, AI and cloud<br/>
-☁️&nbsp;&nbsp;Cloud: AWS &amp; Microsoft Azure (foundational), Vercel<br/>
-🧩&nbsp;&nbsp;Co-founder &amp; Software Developer — Syllabus Sync<br/>
+🧩&nbsp;&nbsp;Co-Founder &amp; Software Developer, Syllabus Sync<br/>
 🌐&nbsp;&nbsp;Full-stack: Next.js, TypeScript, PostgreSQL, Supabase<br/>
-📱&nbsp;&nbsp;Mobile: Flutter, Dart, deep linking &amp; cross-platform development<br/>
-🤖&nbsp;&nbsp;Applied AI: LLM integrations, PyTorch &amp; computer vision<br/>
-🧪&nbsp;&nbsp;Testing: Vitest, Playwright, Flutter Testing &amp; GitHub Actions<br/>
-♿&nbsp;&nbsp;Accessibility-focused, responsive &amp; multilingual user experiences<br/>
-🏢&nbsp;&nbsp;Recently completed a Software Internship at Calumino<br/>
-🤝&nbsp;&nbsp;Open to graduate &amp; junior software engineering roles
+📱&nbsp;&nbsp;Mobile: Flutter and Dart<br/>
+🤖&nbsp;&nbsp;Applied AI: LLM integration, PyTorch and computer vision<br/>
+🧪&nbsp;&nbsp;Testing and CI/CD: Vitest, Playwright, Flutter Testing, GitHub Actions<br/>
+☁️&nbsp;&nbsp;Cloud: foundational AWS and Microsoft Azure; deployment with Vercel<br/>
+🏢&nbsp;&nbsp;Completed a Software Internship at Calumino<br/>
+🤝&nbsp;&nbsp;Open to graduate and junior software engineering roles
 </samp>
 </td>
 </tr>
@@ -53,7 +54,7 @@
 
 <br/>
 
-<img src="https://capsule-render.vercel.app/api?type=rect&color=0:0f172a,30:6366f1,60:22c55e,100:0f172a&height=2" width="100%"/>
+<img alt="" src="https://capsule-render.vercel.app/api?type=rect&color=0:0f172a,30:6366f1,60:22c55e,100:0f172a&height=2" width="100%"/>
 
 <br/>
 
@@ -66,15 +67,15 @@
 
 **🏢 CALUMINO — Software Intern** &nbsp; ![Completed](https://img.shields.io/badge/Completed-6366f1?style=flat-square) ![Jul 2026 – Sep 2026](https://img.shields.io/badge/Jul_2026_–_Sep_2026-0f172a?style=flat-square)
 
-Worked on internal tooling, Python workflows and computer vision review systems, including debugging and testing in an established codebase.
+Contributed to internal software tools and computer vision review workflows in an established codebase, working on Python tooling, debugging and testing, with code reviews alongside engineers.
 
 **🌐 SBR GROUP — Web Developer** &nbsp; ![Oct 2023 – Dec 2024](https://img.shields.io/badge/Oct_2023_–_Dec_2024-0f172a?style=flat-square)
 
-Improved the company's WordPress site and automated internal coordination workflows with Monday.com. Promoted from a three-month internship to a paid role.
+Improved mobile responsiveness, usability and page performance on the company's WordPress site, and automated internal coordination workflows with Monday.com. Promoted from a three-month internship to a paid development role.
 
 <br/>
 
-<img src="https://capsule-render.vercel.app/api?type=rect&color=0:0f172a,30:6366f1,60:22c55e,100:0f172a&height=2" width="100%"/>
+<img alt="" src="https://capsule-render.vercel.app/api?type=rect&color=0:0f172a,30:6366f1,60:22c55e,100:0f172a&height=2" width="100%"/>
 
 <br/>
 
@@ -93,64 +94,18 @@ Improved the company's WordPress site and automated internal coordination workfl
 
 *Full-stack platform that helps students plan their studies, track deadlines and find campus support, currently built and tested around Macquarie University*
 
-![Next.js](https://img.shields.io/badge/Next.js-0f172a?style=flat-square&logo=nextdotjs&logoColor=white) ![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white) ![Supabase](https://img.shields.io/badge/Supabase-3ECF8E?style=flat-square&logo=supabase&logoColor=0f172a) ![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=flat-square&logo=postgresql&logoColor=white) ![Vercel](https://img.shields.io/badge/Vercel-000000?style=flat-square&logo=vercel&logoColor=white)
+![Next.js](https://img.shields.io/badge/Next.js-0f172a?style=flat-square&logo=nextdotjs&logoColor=white) ![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white) ![Supabase](https://img.shields.io/badge/Supabase-3ECF8E?style=flat-square&logo=supabase&logoColor=0f172a) ![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=flat-square&logo=postgresql&logoColor=white) ![Cloudflare Workers](https://img.shields.io/badge/Cloudflare_Workers-F38020?style=flat-square&logo=cloudflare&logoColor=white)
 
+- Co-founded and co-developed with Raouf Abedini; my work includes frontend, authentication, responsive design, accessibility and automated testing
 - Academic planning, deadline tracking and campus support in one responsive interface
 - Multilingual support with RTL layouts across 35 locales
 - Authentication with passkeys and TOTP-based MFA, PostgreSQL row-level security and rate limiting
-- Accessibility-focused front end with automated linting
-- Automated testing with Vitest and Playwright, plus CI/CD via GitHub Actions and deployment on Vercel
-- Works alongside [Sylla](https://sylla.syllabus-sync.app) for AI-assisted study and [Campus Navigation](https://github.com/leoalavi/Campus-Navigation) for wayfinding on mobile
+- Tested with Vitest and Playwright, with CI/CD through GitHub Actions and production on Cloudflare Workers
+- Works alongside [Sylla](https://sylla.syllabus-sync.app) for AI-assisted study and [Campus Navigation](https://github.com/leoalavi/campus-navigation) for wayfinding on mobile
 
 <div align="center">
 
 [![Live Demo](https://img.shields.io/badge/Live_Demo-22c55e?style=for-the-badge&logo=vercel&logoColor=ffffff)](https://syllabus-sync.app) &nbsp; [![Repository](https://img.shields.io/badge/Repository-6366f1?style=for-the-badge&logo=github&logoColor=ffffff)](https://github.com/leoalavi/syllabus-sync)
-
-</div>
-
-</td>
-</tr>
-<tr>
-<td>
-
-**🤖 [Sylla — AI-Assisted Study Platform](https://github.com/leoalavi/Sylla)** &nbsp; ![Active Development](https://img.shields.io/badge/Active_Development-22c55e?style=flat-square)
-
-*AI-assisted study platform built with Next.js, TypeScript, Supabase and the Vercel AI SDK, with streaming chat and early study tools*
-
-![Next.js](https://img.shields.io/badge/Next.js-0f172a?style=flat-square&logo=nextdotjs&logoColor=white) ![React](https://img.shields.io/badge/React-0f172a?style=flat-square&logo=react&logoColor=61DAFB) ![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white) ![Supabase](https://img.shields.io/badge/Supabase-3ECF8E?style=flat-square&logo=supabase&logoColor=0f172a) ![Vercel AI SDK](https://img.shields.io/badge/Vercel_AI_SDK-000000?style=flat-square&logo=vercel&logoColor=white) ![Vitest](https://img.shields.io/badge/Vitest-6E9F18?style=flat-square&logo=vitest&logoColor=white)
-
-- Built streaming AI chat with conversation history persisted in the browser
-- Developed early study workflows for summaries, explanations, flashcards, quizzes and study plans; these currently run on a mock provider while live model integration is in progress
-- Designed to work as the AI study assistant for Syllabus Sync
-- Currently under active development, with additional study features planned
-
-<div align="center">
-
-[![Live Demo](https://img.shields.io/badge/Live_Demo-0ea5e9?style=for-the-badge&logo=vercel&logoColor=ffffff)](https://sylla.syllabus-sync.app) &nbsp; [![Repository](https://img.shields.io/badge/Repository-6366f1?style=for-the-badge&logo=github&logoColor=ffffff)](https://github.com/leoalavi/Sylla)
-
-</div>
-
-</td>
-</tr>
-<tr>
-<td>
-
-**🧭 [Campus Navigation](https://github.com/leoalavi/Campus-Navigation)** &nbsp; ![Active Development](https://img.shields.io/badge/Active_Development-22c55e?style=flat-square)
-
-*Independent iOS and Android app for finding places on campus and walking to them*
-
-![Flutter](https://img.shields.io/badge/Flutter-02569B?style=flat-square&logo=flutter&logoColor=white) ![Dart](https://img.shields.io/badge/Dart-0175C2?style=flat-square&logo=dart&logoColor=white) ![Google Maps](https://img.shields.io/badge/Google_Maps-4285F4?style=flat-square&logo=googlemaps&logoColor=white) ![Supabase](https://img.shields.io/badge/Supabase-3ECF8E?style=flat-square&logo=supabase&logoColor=0f172a) ![Deep Linking](https://img.shields.io/badge/Deep_Linking-0f172a?style=flat-square)
-
-- Search buildings, services, food, parking and other campus locations
-- Switch between a custom campus map and Google Maps, with walking directions and user-location support
-- Indoor 360° panorama tours for supported buildings and locations
-- Opens from Syllabus Sync through deep links
-- Commute preferences and optional Open Day tools, covered by Flutter unit and widget tests
-- Co-developed with Mohammad Raouf Abedini
-
-<div align="center">
-
-[![Repository](https://img.shields.io/badge/Repository-6366f1?style=for-the-badge&logo=github&logoColor=ffffff)](https://github.com/leoalavi/Campus-Navigation)
 
 </div>
 
@@ -165,7 +120,7 @@ Improved the company's WordPress site and automated internal coordination workfl
 
 ![Flutter](https://img.shields.io/badge/Flutter-02569B?style=flat-square&logo=flutter&logoColor=white) ![Dart](https://img.shields.io/badge/Dart-0175C2?style=flat-square&logo=dart&logoColor=white) ![Google Maps](https://img.shields.io/badge/Google_Maps-4285F4?style=flat-square&logo=googlemaps&logoColor=white) ![Deep Linking](https://img.shields.io/badge/Deep_Linking-0f172a?style=flat-square)
 
-- Co-developed and launched across iOS and web
+- Co-developed with Mohammad Raouf Abedini and launched on iOS and web
 - Supported real attendees during the live event
 - Built venue discovery and walking navigation workflows
 - Gathered real-world usability feedback during the event
@@ -173,6 +128,29 @@ Improved the company's WordPress site and automated internal coordination workfl
 <div align="center">
 
 [![Live](https://img.shields.io/badge/Live-f59e0b?style=for-the-badge&logo=googlechrome&logoColor=030014)](https://aon.syllabus-sync.app) &nbsp; [![App Store](https://img.shields.io/badge/App_Store-0D96F6?style=for-the-badge&logo=apple&logoColor=ffffff)](https://apps.apple.com/au/app/astronomy-open-night-2026/id6808865067) &nbsp; [![Repository](https://img.shields.io/badge/Repository-6366f1?style=for-the-badge&logo=github&logoColor=ffffff)](https://github.com/leoalavi/MQ-Astronomy-Open-Night-2026)
+
+</div>
+
+</td>
+</tr>
+<tr>
+<td>
+
+**🤖 [Sylla — AI-Assisted Study Platform](https://github.com/leoalavi/Sylla)** &nbsp; ![Active Development](https://img.shields.io/badge/Active_Development-22c55e?style=flat-square)
+
+*AI-assisted study platform built with Next.js, TypeScript, Supabase and the Vercel AI SDK, with streaming chat and early study tools*
+
+![Next.js](https://img.shields.io/badge/Next.js-0f172a?style=flat-square&logo=nextdotjs&logoColor=white) ![React](https://img.shields.io/badge/React-0f172a?style=flat-square&logo=react&logoColor=61DAFB) ![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white) ![Supabase](https://img.shields.io/badge/Supabase-3ECF8E?style=flat-square&logo=supabase&logoColor=0f172a) ![Vercel AI SDK](https://img.shields.io/badge/Vercel_AI_SDK-000000?style=flat-square&logo=vercel&logoColor=white) ![Vitest](https://img.shields.io/badge/Vitest-6E9F18?style=flat-square&logo=vitest&logoColor=white)
+
+- Built a streaming chat interface with conversation history saved in the browser
+- Built early study tools for summaries, explanations, flashcards, quizzes and study plans, which currently run on a mock provider
+- Live AI chat is implemented but switched off in the public demo, which returns clearly labelled preview replies
+- Designed to work as the AI study assistant for Syllabus Sync
+- Currently under active development, with additional study features planned
+
+<div align="center">
+
+[![Live Demo](https://img.shields.io/badge/Live_Demo-0ea5e9?style=for-the-badge&logo=vercel&logoColor=ffffff)](https://sylla.syllabus-sync.app) &nbsp; [![Repository](https://img.shields.io/badge/Repository-6366f1?style=for-the-badge&logo=github&logoColor=ffffff)](https://github.com/leoalavi/Sylla)
 
 </div>
 
@@ -201,11 +179,36 @@ Improved the company's WordPress site and automated internal coordination workfl
 
 </td>
 </tr>
+<tr>
+<td>
+
+**🧭 [Campus Navigation](https://github.com/leoalavi/campus-navigation)** &nbsp; ![Active Development](https://img.shields.io/badge/Active_Development-22c55e?style=flat-square)
+
+*Independent iOS and Android app for finding places on campus and walking to them*
+
+![Flutter](https://img.shields.io/badge/Flutter-02569B?style=flat-square&logo=flutter&logoColor=white) ![Dart](https://img.shields.io/badge/Dart-0175C2?style=flat-square&logo=dart&logoColor=white) ![Google Maps](https://img.shields.io/badge/Google_Maps-4285F4?style=flat-square&logo=googlemaps&logoColor=white) ![Supabase](https://img.shields.io/badge/Supabase-3ECF8E?style=flat-square&logo=supabase&logoColor=0f172a) ![Deep Linking](https://img.shields.io/badge/Deep_Linking-0f172a?style=flat-square)
+
+- Search buildings, services, food, parking and other campus locations
+- Switch between a custom campus map and Google Maps, with walking directions and user-location support
+- Indoor 360° panorama tours for supported buildings and locations
+- Opens from Syllabus Sync through deep links
+- Commute preferences and optional Open Day tools, covered by Flutter unit and widget tests
+- Co-developed with Mohammad Raouf Abedini
+- In development; not yet publicly released on the app stores
+
+<div align="center">
+
+[![Repository](https://img.shields.io/badge/Repository-6366f1?style=for-the-badge&logo=github&logoColor=ffffff)](https://github.com/leoalavi/campus-navigation)
+
+</div>
+
+</td>
+</tr>
 </table>
 
 <br/>
 
-<img src="https://capsule-render.vercel.app/api?type=rect&color=0:0f172a,30:6366f1,60:22c55e,100:0f172a&height=2" width="100%"/>
+<img alt="" src="https://capsule-render.vercel.app/api?type=rect&color=0:0f172a,30:6366f1,60:22c55e,100:0f172a&height=2" width="100%"/>
 
 <br/>
 
@@ -223,8 +226,6 @@ Improved the company's WordPress site and automated internal coordination workfl
 [![JavaScript](https://skillicons.dev/icons?i=js&theme=dark)](https://developer.mozilla.org/en-US/docs/Web/JavaScript)
 [![Dart](https://skillicons.dev/icons?i=dart&theme=dark)](https://dart.dev)
 [![Java](https://skillicons.dev/icons?i=java&theme=dark)](https://www.java.com)
-[![HTML](https://skillicons.dev/icons?i=html&theme=dark)](https://developer.mozilla.org/en-US/docs/Web/HTML)
-[![CSS](https://skillicons.dev/icons?i=css&theme=dark)](https://developer.mozilla.org/en-US/docs/Web/CSS)
 &nbsp;
 [![SQL](https://img.shields.io/badge/SQL-0f172a?style=flat-square&logo=postgresql&logoColor=6366f1)](https://www.postgresql.org)
 
@@ -234,6 +235,8 @@ Improved the company's WordPress site and automated internal coordination workfl
 [![Next.js](https://skillicons.dev/icons?i=nextjs&theme=dark)](https://nextjs.org)
 [![Tailwind CSS](https://skillicons.dev/icons?i=tailwind&theme=dark)](https://tailwindcss.com)
 [![Flutter](https://skillicons.dev/icons?i=flutter&theme=dark)](https://flutter.dev)
+[![HTML](https://skillicons.dev/icons?i=html&theme=dark)](https://developer.mozilla.org/en-US/docs/Web/HTML)
+[![CSS](https://skillicons.dev/icons?i=css&theme=dark)](https://developer.mozilla.org/en-US/docs/Web/CSS)
 
 **[ BACKEND & DATABASES ]**
 
@@ -247,11 +250,17 @@ Improved the company's WordPress site and automated internal coordination workfl
 
 [![Git](https://skillicons.dev/icons?i=git&theme=dark)](https://git-scm.com)
 [![GitHub Actions](https://skillicons.dev/icons?i=githubactions&theme=dark)](https://github.com/features/actions)
-[![Vercel](https://skillicons.dev/icons?i=vercel&theme=dark)](https://vercel.com)
 &nbsp;
 [![Vitest](https://img.shields.io/badge/Vitest-6366f1?style=for-the-badge&logo=vitest&logoColor=ffffff)](https://vitest.dev)
 [![Playwright](https://img.shields.io/badge/Playwright-22c55e?style=for-the-badge&logo=playwright&logoColor=ffffff)](https://playwright.dev)
 [![Flutter Testing](https://img.shields.io/badge/Flutter_Testing-0f172a?style=for-the-badge&logo=flutter&logoColor=02569B)](https://docs.flutter.dev/testing)
+![CI/CD](https://img.shields.io/badge/CI%2FCD-0f172a?style=for-the-badge)
+
+**[ CLOUD & DEPLOYMENT ]**
+
+![AWS, foundational](https://img.shields.io/badge/AWS-Foundational-6366f1?style=for-the-badge&labelColor=0f172a)
+![Microsoft Azure, foundational](https://img.shields.io/badge/Microsoft_Azure-Foundational-6366f1?style=for-the-badge&labelColor=0f172a)
+[![Vercel, deployment](https://img.shields.io/badge/Vercel-Deployment-22c55e?style=for-the-badge&logo=vercel&logoColor=ffffff&labelColor=0f172a)](https://vercel.com)
 
 **[ APPLIED AI ]**
 
@@ -268,7 +277,7 @@ Improved the company's WordPress site and automated internal coordination workfl
 
 <br/>
 
-<img src="https://capsule-render.vercel.app/api?type=rect&color=0:0f172a,30:6366f1,60:22c55e,100:0f172a&height=2" width="100%"/>
+<img alt="" src="https://capsule-render.vercel.app/api?type=rect&color=0:0f172a,30:6366f1,60:22c55e,100:0f172a&height=2" width="100%"/>
 
 <br/>
 
@@ -277,19 +286,17 @@ Improved the company's WordPress site and automated internal coordination workfl
 
 ### `> status --active-builds`
 
-| 🛠 Project | Description | Stack | Status |
-|:---|:---|:---|:---:|
-| **Syllabus Sync** | Student experience platform · academic planning, deadlines & campus support | ![Next.js](https://img.shields.io/badge/Next.js-0f172a?style=flat-square&logo=nextdotjs&logoColor=white) ![Supabase](https://img.shields.io/badge/Supabase-3ECF8E?style=flat-square&logo=supabase&logoColor=0f172a) | ![Active](https://img.shields.io/badge/●_Active-22c55e?style=flat-square) |
-| **Sylla** | AI-assisted study platform · streaming chat & study workflows | ![Next.js](https://img.shields.io/badge/Next.js-0f172a?style=flat-square&logo=nextdotjs&logoColor=white) ![Vercel AI SDK](https://img.shields.io/badge/Vercel_AI_SDK-000000?style=flat-square&logo=vercel&logoColor=white) | ![Active](https://img.shields.io/badge/●_Active-22c55e?style=flat-square) |
-| **Campus Navigation** | Independent iOS & Android campus wayfinding app · Syllabus Sync ecosystem | ![Flutter](https://img.shields.io/badge/Flutter-02569B?style=flat-square&logo=flutter&logoColor=white) ![Google Maps](https://img.shields.io/badge/Google_Maps-4285F4?style=flat-square&logo=googlemaps&logoColor=white) | ![Active](https://img.shields.io/badge/●_Active-22c55e?style=flat-square) |
-| **Astronomy Open Night 2026** | Flutter event navigation app · live event deployment across iOS & web | ![Flutter](https://img.shields.io/badge/Flutter-02569B?style=flat-square&logo=flutter&logoColor=white) ![Google Maps](https://img.shields.io/badge/Google_Maps-4285F4?style=flat-square&logo=googlemaps&logoColor=white) | ![Shipped](https://img.shields.io/badge/●_Shipped-f59e0b?style=flat-square) |
-| **CIFAR-10 Pipeline** | Model comparison & interpretability tooling · PyTorch | ![PyTorch](https://img.shields.io/badge/PyTorch-EE4C2C?style=flat-square&logo=pytorch&logoColor=white) | ![Shipped](https://img.shields.io/badge/●_Shipped-6366f1?style=flat-square) |
+| 🛠 Project | Description | Stack |
+|:---|:---|:---|
+| **Syllabus Sync** | Student experience platform · academic planning, deadlines & campus support | ![Next.js](https://img.shields.io/badge/Next.js-0f172a?style=flat-square&logo=nextdotjs&logoColor=white) ![Supabase](https://img.shields.io/badge/Supabase-3ECF8E?style=flat-square&logo=supabase&logoColor=0f172a) |
+| **Sylla** | AI-assisted study platform · streaming chat & study workflows | ![Next.js](https://img.shields.io/badge/Next.js-0f172a?style=flat-square&logo=nextdotjs&logoColor=white) ![Vercel AI SDK](https://img.shields.io/badge/Vercel_AI_SDK-000000?style=flat-square&logo=vercel&logoColor=white) |
+| **Campus Navigation** | Independent iOS & Android campus wayfinding app · Syllabus Sync ecosystem | ![Flutter](https://img.shields.io/badge/Flutter-02569B?style=flat-square&logo=flutter&logoColor=white) ![Google Maps](https://img.shields.io/badge/Google_Maps-4285F4?style=flat-square&logo=googlemaps&logoColor=white) |
 
 </div>
 
 <br/>
 
-<img src="https://capsule-render.vercel.app/api?type=rect&color=0:0f172a,30:6366f1,60:22c55e,100:0f172a&height=2" width="100%"/>
+<img alt="" src="https://capsule-render.vercel.app/api?type=rect&color=0:0f172a,30:6366f1,60:22c55e,100:0f172a&height=2" width="100%"/>
 
 <br/>
 
@@ -300,19 +307,16 @@ Improved the company's WordPress site and automated internal coordination workfl
 
 | 🎓 Program | 🏛 Institution | 📅 Completed |
 |:---|:---|:---|
-| **Bachelor of Information Technology** | Macquarie University | 2026 |
+| **Bachelor of Information Technology**<br/>Majors: Artificial Intelligence; Web and Mobile Application Development<br/>WAM: 76/100 (Distinction) | Macquarie University | 2026 |
 | **Certificate IV in IT (Programming)** | TAFE NSW | 2023 |
 
-**Majors:** Artificial Intelligence; Web and Mobile Application Development
-**WAM:** 76/100 (Distinction)
-
-*Focus areas: software engineering, full-stack development, mobile applications, databases, data structures and algorithms, and applied AI.*
+*Degree focus areas: software engineering, full-stack development, mobile applications, databases, data structures and algorithms, and applied AI.*
 
 </div>
 
 <br/>
 
-<img src="https://capsule-render.vercel.app/api?type=rect&color=0:0f172a,30:6366f1,60:22c55e,100:0f172a&height=2" width="100%"/>
+<img alt="" src="https://capsule-render.vercel.app/api?type=rect&color=0:0f172a,30:6366f1,60:22c55e,100:0f172a&height=2" width="100%"/>
 
 <br/>
 
@@ -323,15 +327,15 @@ Improved the company's WordPress site and automated internal coordination workfl
 
 <br/>
 
-<img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=leoalavi&theme=github_dark" width="100%"/>
+<img alt="GitHub profile summary for leoalavi" src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=leoalavi&theme=github_dark" width="100%"/>
 
 <br/>
 
-<img src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=leoalavi&theme=github_dark" height="160em"/>
+<img alt="GitHub statistics for leoalavi" src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=leoalavi&theme=github_dark" height="160em"/>
 &nbsp;
-<img src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=leoalavi&theme=github_dark" height="160em"/>
+<img alt="Repositories by language for leoalavi" src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=leoalavi&theme=github_dark" height="160em"/>
 &nbsp;
-<img src="https://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=leoalavi&theme=github_dark" height="160em"/>
+<img alt="Commits by language for leoalavi" src="https://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=leoalavi&theme=github_dark" height="160em"/>
 
 <br/>
 
@@ -341,7 +345,7 @@ Improved the company's WordPress site and automated internal coordination workfl
 
 <br/>
 
-<img src="https://capsule-render.vercel.app/api?type=rect&color=0:0f172a,30:6366f1,60:22c55e,100:0f172a&height=2" width="100%"/>
+<img alt="" src="https://capsule-render.vercel.app/api?type=rect&color=0:0f172a,30:6366f1,60:22c55e,100:0f172a&height=2" width="100%"/>
 
 <br/>
 
@@ -356,7 +360,7 @@ Improved the company's WordPress site and automated internal coordination workfl
 
 <br/>
 
-<img src="https://capsule-render.vercel.app/api?type=rect&color=0:0f172a,30:6366f1,60:22c55e,100:0f172a&height=2" width="100%"/>
+<img alt="" src="https://capsule-render.vercel.app/api?type=rect&color=0:0f172a,30:6366f1,60:22c55e,100:0f172a&height=2" width="100%"/>
 
 <br/>
 
@@ -370,7 +374,8 @@ Improved the company's WordPress site and automated internal coordination workfl
 > Protocol   : HTTPS   |  Auth: Open
 > Target     : Leo Alavi — Software Engineer
 > Location   : Sydney, Australia
-> Status     : [●] ONLINE — open to graduate & early-career opportunities
+> Status     : [●] ONLINE — open to graduate & early-career
+>              software engineering opportunities
 ```
 
 [![Portfolio](https://img.shields.io/badge/Portfolio-Visit-22c55e?style=for-the-badge&labelColor=0f172a)](https://leoalavi.dev)
