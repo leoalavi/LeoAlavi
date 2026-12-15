@@ -4,7 +4,7 @@
 
 # Leo Alavi
 
-[![Typing SVG](https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=700&size=22&duration=2800&pause=700&color=6366F1&center=true&vCenter=true&width=860&lines=Graduate+Software+Engineer+%E2%80%94+Full-Stack%2C+Mobile+%26+Applied+AI;Co-founder+%26+Developer+%E2%80%94+Syllabus+Sync;Next.js+%7C+TypeScript+%7C+Flutter+%7C+Dart+%7C+PyTorch;Astronomy+Open+Night+2026+%E2%80%94+Shipped+on+iOS+%26+web;Final-Year+IT+Student+%E2%80%94+Macquarie+University%2C+Nov+2026;Open+to+Graduate+%26+Junior+Software+Roles)](https://git.io/typing-svg)
+[![Typing SVG](https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=700&size=22&duration=2800&pause=700&color=6366F1&center=true&vCenter=true&width=860&lines=Software+Engineer+%E2%80%94+Full-Stack%2C+AI+%26+Cloud;Co-founder+%26+Developer+%E2%80%94+Syllabus+Sync;Next.js+%7C+TypeScript+%7C+Flutter+%7C+Dart+%7C+PyTorch;Astronomy+Open+Night+2026+%E2%80%94+Shipped+on+iOS+%26+web;Bachelor+of+IT+%E2%80%94+Macquarie+University%2C+2026;Open+to+Graduate+%26+Junior+Software+Roles)](https://git.io/typing-svg)
 
 </div>
 
@@ -33,16 +33,17 @@
 
 ```
 ┌──────────────────────────────────────────────────────────────────────────┐
-│  🎓  Final-year IT student — Macquarie University, graduating Nov 2026   │
-│  💻  Graduate Software Engineer — full-stack, mobile & applied AI        │
+│  🎓  Bachelor of Information Technology, Macquarie University, 2026      │
+│  💻  Software Engineer: full-stack, AI and cloud                         │
+│  ☁️  Cloud: AWS & Microsoft Azure (foundational), Vercel                 │
 │  🧩  Co-founder & Software Developer — Syllabus Sync                     │
 │  🌐  Full-stack: Next.js, TypeScript, PostgreSQL, Supabase               │
 │  📱  Mobile: Flutter, Dart, deep linking & cross-platform development    │
 │  🤖  Applied AI: LLM integrations, PyTorch & computer vision             │
 │  🧪  Testing: Vitest, Playwright, Flutter Testing & GitHub Actions       │
-│  ♿  Accessibility-focused, responsive & multilingual user experiences    │
+│  ♿  Accessibility-focused, responsive & multilingual user experiences   │
 │  🏢  Recently completed a Software Internship at Calumino                │
-│  🤝  Open to graduate, junior & early-career software roles              │
+│  🤝  Open to graduate & junior software engineering roles                │
 └──────────────────────────────────────────────────────────────────────────┘
 ```
 
@@ -61,7 +62,11 @@
 
 **🏢 CALUMINO — Software Intern** &nbsp; ![Completed](https://img.shields.io/badge/Completed-6366f1?style=flat-square) ![Jul 2026 – Sep 2026](https://img.shields.io/badge/Jul_2026_–_Sep_2026-0f172a?style=flat-square)
 
-Contributed to internal software tooling, Python-based workflows, computer vision review systems, debugging and testing within an established engineering codebase.
+Worked on internal tooling, Python workflows and computer vision review systems, including debugging and testing in an established codebase.
+
+**🌐 SBR GROUP — Web Developer** &nbsp; ![Oct 2023 – Dec 2024](https://img.shields.io/badge/Oct_2023_–_Dec_2024-0f172a?style=flat-square)
+
+Improved the company's WordPress site and automated internal coordination workflows with Monday.com. Promoted from a three-month internship to a paid role.
 
 <br/>
 
@@ -82,7 +87,7 @@ Contributed to internal software tooling, Python-based workflows, computer visio
 
 **🚀 [Syllabus Sync](https://syllabus-sync.app)** &nbsp; ![Co-Founder](https://img.shields.io/badge/Co--Founder-22c55e?style=flat-square) ![Active](https://img.shields.io/badge/●_Active-6366f1?style=flat-square)
 
-*Full-stack student experience platform for academic planning, deadlines, campus support and connected study tools, currently developed and validated around Macquarie University*
+*Full-stack platform that helps students plan their studies, track deadlines and find campus support, currently built and tested around Macquarie University*
 
 ![Next.js](https://img.shields.io/badge/Next.js-0f172a?style=flat-square&logo=nextdotjs&logoColor=white) ![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white) ![Supabase](https://img.shields.io/badge/Supabase-3ECF8E?style=flat-square&logo=supabase&logoColor=0f172a) ![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=flat-square&logo=postgresql&logoColor=white) ![Vercel](https://img.shields.io/badge/Vercel-000000?style=flat-square&logo=vercel&logoColor=white)
 
@@ -91,7 +96,7 @@ Contributed to internal software tooling, Python-based workflows, computer visio
 - Authentication with passkeys and TOTP-based MFA, PostgreSQL row-level security and rate limiting
 - Accessibility-focused front end with automated linting
 - Automated testing with Vitest and Playwright, plus CI/CD via GitHub Actions and deployment on Vercel
-- Part of a connected ecosystem: [Sylla](https://sylla.syllabus-sync.app) is a connected AI-assisted study layer, and [Campus Navigation](https://github.com/leoalavi/Campus-Navigation) is the connected mobile wayfinding companion
+- Works alongside [Sylla](https://sylla.syllabus-sync.app) for AI-assisted study and [Campus Navigation](https://github.com/leoalavi/Campus-Navigation) for wayfinding on mobile
 
 <div align="center">
 
@@ -106,13 +111,13 @@ Contributed to internal software tooling, Python-based workflows, computer visio
 
 **🤖 [Sylla — AI-Assisted Study Platform](https://github.com/leoalavi/Sylla)** &nbsp; ![Active Development](https://img.shields.io/badge/Active_Development-22c55e?style=flat-square)
 
-*AI-assisted study platform built with Next.js, TypeScript, Supabase and the Vercel AI SDK, with streaming responses, local conversation history and early structured study workflows*
+*AI-assisted study platform built with Next.js, TypeScript, Supabase and the Vercel AI SDK, with streaming chat and early study tools*
 
 ![Next.js](https://img.shields.io/badge/Next.js-0f172a?style=flat-square&logo=nextdotjs&logoColor=white) ![React](https://img.shields.io/badge/React-0f172a?style=flat-square&logo=react&logoColor=61DAFB) ![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white) ![Supabase](https://img.shields.io/badge/Supabase-3ECF8E?style=flat-square&logo=supabase&logoColor=0f172a) ![Vercel AI SDK](https://img.shields.io/badge/Vercel_AI_SDK-000000?style=flat-square&logo=vercel&logoColor=white) ![Vitest](https://img.shields.io/badge/Vitest-6E9F18?style=flat-square&logo=vitest&logoColor=white)
 
 - Built streaming AI chat with conversation history persisted in the browser
 - Developed early study workflows for summaries, explanations, flashcards, quizzes and study plans; these currently run on a mock provider while live model integration is in progress
-- Designed Sylla as a connected AI-assisted study layer within the broader Syllabus Sync ecosystem
+- Designed to work as the AI study assistant for Syllabus Sync
 - Currently under active development, with additional study features planned
 
 <div align="center">
@@ -128,14 +133,14 @@ Contributed to internal software tooling, Python-based workflows, computer visio
 
 **🧭 [Campus Navigation](https://github.com/leoalavi/Campus-Navigation)** &nbsp; ![Active Development](https://img.shields.io/badge/Active_Development-22c55e?style=flat-square)
 
-*Independent iOS and Android campus wayfinding app for location discovery, walking navigation and connected campus experiences*
+*Independent iOS and Android app for finding places on campus and walking to them*
 
 ![Flutter](https://img.shields.io/badge/Flutter-02569B?style=flat-square&logo=flutter&logoColor=white) ![Dart](https://img.shields.io/badge/Dart-0175C2?style=flat-square&logo=dart&logoColor=white) ![Google Maps](https://img.shields.io/badge/Google_Maps-4285F4?style=flat-square&logo=googlemaps&logoColor=white) ![Supabase](https://img.shields.io/badge/Supabase-3ECF8E?style=flat-square&logo=supabase&logoColor=0f172a) ![Deep Linking](https://img.shields.io/badge/Deep_Linking-0f172a?style=flat-square)
 
 - Search buildings, services, food, parking and other campus locations
 - Switch between a custom campus map and Google Maps, with walking directions and user-location support
 - Indoor 360° panorama tours for supported buildings and locations
-- Connected to the Syllabus Sync ecosystem through deep-link handoff
+- Opens from Syllabus Sync through deep links
 - Commute preferences and optional Open Day tools, covered by Flutter unit and widget tests
 - Co-developed with Mohammad Raouf Abedini
 
@@ -152,7 +157,7 @@ Contributed to internal software tooling, Python-based workflows, computer visio
 
 **🌌 [Astronomy Open Night 2026](https://github.com/leoalavi/MQ-Astronomy-Open-Night-2026)** &nbsp; ![Shipped](https://img.shields.io/badge/Shipped-f59e0b?style=flat-square)
 
-*Flutter event navigation app developed for Macquarie University's Astronomy Open Night 2026, supporting venue discovery, event information and Google Maps walking directions — an independent student project, not an official university product*
+*Flutter event navigation app developed for Macquarie University's Astronomy Open Night 2026, supporting venue discovery, event information and Google Maps walking directions. An independent student project, not an official university product*
 
 ![Flutter](https://img.shields.io/badge/Flutter-02569B?style=flat-square&logo=flutter&logoColor=white) ![Dart](https://img.shields.io/badge/Dart-0175C2?style=flat-square&logo=dart&logoColor=white) ![Google Maps](https://img.shields.io/badge/Google_Maps-4285F4?style=flat-square&logo=googlemaps&logoColor=white) ![Deep Linking](https://img.shields.io/badge/Deep_Linking-0f172a?style=flat-square)
 
@@ -289,12 +294,13 @@ Contributed to internal software tooling, Python-based workflows, computer visio
 
 ### `> cat education.log`
 
-| 🎓 Program | 🏛 Institution | 📅 Expected |
+| 🎓 Program | 🏛 Institution | 📅 Completed |
 |:---|:---|:---|
-| **Information Technology (Final Year)** | Macquarie University | Nov 2026 |
+| **Bachelor of Information Technology** | Macquarie University | 2026 |
+| **Certificate IV in IT (Programming)** | TAFE NSW | 2023 |
 
 **Majors:** Artificial Intelligence; Web and Mobile Application Development
-**WAM:** 75/100 (Distinction)
+**WAM:** 76/100 (Distinction)
 
 *Focus areas: software engineering, full-stack development, mobile applications, databases, data structures and algorithms, and applied AI.*
 
@@ -358,7 +364,7 @@ Contributed to internal software tooling, Python-based workflows, computer visio
 ```
 > Establishing connection...
 > Protocol   : HTTPS   |  Auth: Open
-> Target     : Leo Alavi — Graduate Software Engineer
+> Target     : Leo Alavi — Software Engineer
 > Location   : Sydney, Australia
 > Status     : [●] ONLINE — open to graduate & early-career opportunities
 ```
