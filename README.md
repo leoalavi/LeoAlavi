@@ -41,7 +41,7 @@
 │  📱  Mobile: Flutter, Dart, deep linking & cross-platform development    │
 │  🤖  Applied AI: LLM integrations, PyTorch & computer vision             │
 │  🧪  Testing: Vitest, Playwright, Flutter Testing & GitHub Actions       │
-│  ♿  Accessibility-focused, responsive & multilingual user experiences   │
+│  ♿  Accessibility-focused, responsive & multilingual user experiences     
 │  🏢  Recently completed a Software Internship at Calumino                │
 │  🤝  Open to graduate & junior software engineering roles                │
 └──────────────────────────────────────────────────────────────────────────┘
