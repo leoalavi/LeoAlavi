@@ -31,21 +31,25 @@
 
 </div>
 
-```
-┌──────────────────────────────────────────────────────────────────────────┐
-│  🎓  Bachelor of Information Technology, Macquarie University, 2026      │
-│  💻  Software Engineer: full-stack, AI and cloud                         │
-│  ☁️  Cloud: AWS & Microsoft Azure (foundational), Vercel                 │
-│  🧩  Co-founder & Software Developer — Syllabus Sync                     │
-│  🌐  Full-stack: Next.js, TypeScript, PostgreSQL, Supabase               │
-│  📱  Mobile: Flutter, Dart, deep linking & cross-platform development    │
-│  🤖  Applied AI: LLM integrations, PyTorch & computer vision             │
-│  🧪  Testing: Vitest, Playwright, Flutter Testing & GitHub Actions       │
-│  ♿  Accessibility-focused, responsive & multilingual user experiences    │
-│  🏢  Recently completed a Software Internship at Calumino                │
-│  🤝  Open to graduate & junior software engineering roles                │
-└──────────────────────────────────────────────────────────────────────────┘
-```
+<table align="center">
+<tr>
+<td>
+<samp>
+🎓&nbsp;&nbsp;Bachelor of Information Technology, Macquarie University, 2026<br/>
+💻&nbsp;&nbsp;Software Engineer: full-stack, AI and cloud<br/>
+☁️&nbsp;&nbsp;Cloud: AWS &amp; Microsoft Azure (foundational), Vercel<br/>
+🧩&nbsp;&nbsp;Co-founder &amp; Software Developer — Syllabus Sync<br/>
+🌐&nbsp;&nbsp;Full-stack: Next.js, TypeScript, PostgreSQL, Supabase<br/>
+📱&nbsp;&nbsp;Mobile: Flutter, Dart, deep linking &amp; cross-platform development<br/>
+🤖&nbsp;&nbsp;Applied AI: LLM integrations, PyTorch &amp; computer vision<br/>
+🧪&nbsp;&nbsp;Testing: Vitest, Playwright, Flutter Testing &amp; GitHub Actions<br/>
+♿&nbsp;&nbsp;Accessibility-focused, responsive &amp; multilingual user experiences<br/>
+🏢&nbsp;&nbsp;Recently completed a Software Internship at Calumino<br/>
+🤝&nbsp;&nbsp;Open to graduate &amp; junior software engineering roles
+</samp>
+</td>
+</tr>
+</table>
 
 <br/>
 
