@@ -1,6 +1,6 @@
 # Leo Alavi
 
-**Software Engineer | Full-Stack, Applied AI & Cloud**
+**Graduate Software Engineer | Full-Stack, Applied AI & Cloud**
 
 I build web, mobile and AI-assisted software from Sydney. I completed the requirements for a Bachelor of Information Technology at Macquarie University (majors: Artificial Intelligence; Web & Mobile Application Development), worked as a software intern at Calumino and as a web developer at SBR Group, and co-founded Syllabus Sync.
 
