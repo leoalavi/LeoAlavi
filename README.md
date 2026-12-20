@@ -4,9 +4,9 @@
 
 # Leo Alavi
 
-**Graduate Software Engineer | Full-Stack, Applied AI &amp; Cloud**
+**Software Engineer | Full-Stack, AI &amp; Cloud | Macquarie University IT Graduate**
 
-[![Animated summary of Leo Alavi's role, tools, projects and degree](https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=700&size=20&duration=2800&pause=700&color=6366F1&center=true&vCenter=true&width=640&lines=Graduate+Software+Engineer+%E2%80%94+Sydney;Full-Stack%2C+Applied+AI+%26+Cloud;Co-Founder+%26+Developer+%E2%80%94+Syllabus+Sync;Next.js+%7C+TypeScript+%7C+Flutter+%7C+Python+%7C+PyTorch;Astronomy+Open+Night+2026+%E2%80%94+iOS+%26+Web;Information+Technology+%E2%80%94+Macquarie+University)](https://git.io/typing-svg)
+[![Animated summary of Leo Alavi's role, tools, projects and degree](https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=700&size=20&duration=2800&pause=700&color=6366F1&center=true&vCenter=true&width=640&lines=Software+Engineer+%E2%80%94+Full-Stack%2C+AI+%26+Cloud;Co-Founder+%26+Developer+%E2%80%94+Syllabus+Sync;Next.js+%7C+TypeScript+%7C+Flutter+%7C+Python+%7C+PyTorch;Astronomy+Open+Night+2026+%E2%80%94+iOS+%26+Web;IT+Graduate+%E2%80%94+Macquarie+University)](https://git.io/typing-svg)
 
 </div>
 
@@ -37,8 +37,8 @@
 <tr>
 <td>
 <samp>
-🎓&nbsp;&nbsp;Bachelor of IT studies completed at Macquarie University, 2026<br/>
-💻&nbsp;&nbsp;Graduate Software Engineer: full-stack, applied AI and cloud<br/>
+🎓&nbsp;&nbsp;IT Graduate, Macquarie University<br/>
+💻&nbsp;&nbsp;Software Engineer: full-stack, AI and cloud<br/>
 🧩&nbsp;&nbsp;Co-Founder &amp; Software Developer, Syllabus Sync<br/>
 🌐&nbsp;&nbsp;Full-stack: Next.js, TypeScript, PostgreSQL, Supabase<br/>
 📱&nbsp;&nbsp;Mobile: Flutter and Dart<br/>
@@ -376,7 +376,7 @@ Improved mobile responsiveness, usability and page performance on the company's 
 ```
 > Establishing connection...
 > Protocol   : HTTPS   |  Auth: Open
-> Target     : Leo Alavi — Graduate Software Engineer
+> Target     : Leo Alavi — Software Engineer
 > Location   : Sydney, Australia
 > Status     : [●] ONLINE — building Syllabus Sync and Sylla
 ```
