@@ -160,7 +160,7 @@ Improved mobile responsiveness, usability and page performance on the company's 
 <tr>
 <td>
 
-**🔭 [VisionBench](https://github.com/leoalavi/VisionBench)** &nbsp; ![Shipped](https://img.shields.io/badge/Shipped-6366f1?style=flat-square) ![97.47% Accuracy](https://img.shields.io/badge/97.47%25_on_CIFAR--10-f59e0b?style=flat-square)
+**🔭 [VisionBench — Computer Vision Model Benchmark](https://github.com/leoalavi/VisionBench)** &nbsp; ![Shipped](https://img.shields.io/badge/Shipped-6366f1?style=flat-square) ![97.47% Accuracy](https://img.shields.io/badge/97.47%25_on_CIFAR--10-f59e0b?style=flat-square)
 
 *Computer vision benchmark comparing DINOv2, SigLIP 2, ConvNeXt and ResNet-18 on accuracy, speed, memory and licensing*
 
@@ -183,16 +183,16 @@ Improved mobile responsiveness, usability and page performance on the company's 
 <tr>
 <td>
 
-**📄 [KnowledgeFlow](https://github.com/leoalavi/KnowledgeFlow)** &nbsp; ![Local Build Complete](https://img.shields.io/badge/Local_Build_Complete-22c55e?style=flat-square) ![AWS Planned 2027](https://img.shields.io/badge/AWS_Planned_2027-0ea5e9?style=flat-square)
+**📄 [KnowledgeFlow — Cloud-Native Document Processing Platform](https://github.com/leoalavi/KnowledgeFlow)** &nbsp; ![Local Build Complete](https://img.shields.io/badge/Local_Build_Complete-22c55e?style=flat-square) ![AWS Planned 2027](https://img.shields.io/badge/AWS_Planned_2027-0ea5e9?style=flat-square)
 
-*Event-driven service that turns PDF and text documents into text chunks with page references for AI applications*
+*Event-driven platform, designed for serverless AWS, that turns PDF and text documents into text chunks with page references for AI applications*
 
 ![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white) ![FastAPI](https://img.shields.io/badge/FastAPI-009688?style=flat-square&logo=fastapi&logoColor=white) ![Docker](https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white)
 
 - FastAPI service and queue worker built on the S3, SQS and DynamoDB APIs, run locally with emulators
 - Idempotent processing with time-limited leases, retries and a dead-letter queue
 - Each PDF is parsed in a separate, restricted process
-- 145 unit and 23 integration tests passing; all 60 documents completed in a local crash test
+- 168 automated tests passing (145 unit, 23 integration); all 60 documents completed in a local crash test
 - Not deployed to AWS and not connected to Sylla yet; both are planned
 
 <div align="center">
