@@ -160,21 +160,44 @@ Improved mobile responsiveness, usability and page performance on the company's 
 <tr>
 <td>
 
-**🤖 [CIFAR-10 Image Classification](https://github.com/leoalavi/CIFAR-10-Image-Classification)** &nbsp; ![Shipped](https://img.shields.io/badge/Shipped-6366f1?style=flat-square) ![87.48% Accuracy](https://img.shields.io/badge/87.48%25_Accuracy-f59e0b?style=flat-square)
+**🔭 [VisionBench](https://github.com/leoalavi/VisionBench)** &nbsp; ![Shipped](https://img.shields.io/badge/Shipped-6366f1?style=flat-square) ![97.47% Accuracy](https://img.shields.io/badge/97.47%25_on_CIFAR--10-f59e0b?style=flat-square)
 
-*Earlier applied-AI project comparing a custom CNN, MobileNetV2, and ResNet-18 with Grad-CAM interpretability and a Gradio demo*
+*Computer vision benchmark comparing DINOv2, SigLIP 2, ConvNeXt and ResNet-18 on accuracy, speed, memory and licensing*
 
-![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white) ![PyTorch](https://img.shields.io/badge/PyTorch-EE4C2C?style=flat-square&logo=pytorch&logoColor=white) ![Gradio](https://img.shields.io/badge/Gradio-f59e0b?style=flat-square&logo=huggingface&logoColor=0f172a)
+![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white) ![PyTorch](https://img.shields.io/badge/PyTorch-EE4C2C?style=flat-square&logo=pytorch&logoColor=white) ![Transformers](https://img.shields.io/badge/Transformers-FFD21E?style=flat-square&logo=huggingface&logoColor=0f172a) ![Gradio](https://img.shields.io/badge/Gradio-f59e0b?style=flat-square&logo=huggingface&logoColor=0f172a)
 
-- Evaluated multiple deep learning architectures on CIFAR-10 under controlled conditions
-- Applied data augmentation, cosine annealing, and progressive unfreezing for generalisation
-- Built in Grad-CAM interpretability, INT8 quantisation, and CLI inference tooling
-- ResNet-18 reached **87.48% test accuracy** via transfer learning
-- Deployed as an interactive demo on Hugging Face Spaces
+- DINOv2 with a linear probe reached **97.47%** on the 10,000-image CIFAR-10 test set (single run), against 87.48% for the original ResNet-18
+- Zero-shot, linear-probe and fine-tuned results reported separately, with models selected on validation data only
+- Shared inference service, CLI and live demo, with Grad-CAM and attention-based explanations
+- 177 automated tests, run in GitHub Actions
+- Non-commercial model weights are kept out of the demo and the default service
 
 <div align="center">
 
-[![Live Demo](https://img.shields.io/badge/Live_Demo-f59e0b?style=for-the-badge&logo=huggingface&logoColor=030014)](https://cifar10.leoalavi.dev) &nbsp; [![Repository](https://img.shields.io/badge/Repository-6366f1?style=for-the-badge&logo=github&logoColor=ffffff)](https://github.com/leoalavi/CIFAR-10-Image-Classification)
+[![Live Demo](https://img.shields.io/badge/Live_Demo-f59e0b?style=for-the-badge&logo=huggingface&logoColor=030014)](https://visionbench.leoalavi.dev) &nbsp; [![Repository](https://img.shields.io/badge/Repository-6366f1?style=for-the-badge&logo=github&logoColor=ffffff)](https://github.com/leoalavi/VisionBench)
+
+</div>
+
+</td>
+</tr>
+<tr>
+<td>
+
+**📄 [KnowledgeFlow](https://github.com/leoalavi/KnowledgeFlow)** &nbsp; ![Local Build Complete](https://img.shields.io/badge/Local_Build_Complete-22c55e?style=flat-square) ![AWS Planned 2027](https://img.shields.io/badge/AWS_Planned_2027-0ea5e9?style=flat-square)
+
+*Event-driven service that turns PDF and text documents into text chunks with page references for AI applications*
+
+![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white) ![FastAPI](https://img.shields.io/badge/FastAPI-009688?style=flat-square&logo=fastapi&logoColor=white) ![Docker](https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white)
+
+- FastAPI service and queue worker built on the S3, SQS and DynamoDB APIs, run locally with emulators
+- Idempotent processing with time-limited leases, retries and a dead-letter queue
+- Each PDF is parsed in a separate, restricted process
+- 145 unit and 23 integration tests passing; all 60 documents completed in a local crash test
+- Not deployed to AWS and not connected to Sylla yet; both are planned
+
+<div align="center">
+
+[![Repository](https://img.shields.io/badge/Repository-6366f1?style=for-the-badge&logo=github&logoColor=ffffff)](https://github.com/leoalavi/KnowledgeFlow)
 
 </div>
 
