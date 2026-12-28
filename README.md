@@ -21,7 +21,7 @@
 
 > **Software Engineer | Full-Stack, AI & Cloud**
 
-Bachelor of IT, Macquarie University: degree requirements completed, graduating February 2027. Based in Sydney, Australia.
+Bachelor of IT, Macquarie University: degree requirements completed in November 2026; expected graduation in February 2027. Based in Sydney, Australia.
 
 **[Portfolio](https://www.leoalavi.dev)** · **[LinkedIn](https://www.linkedin.com/in/leo-alavi/)** · **[Projects](#-featured-projects)** · **[Skills](#-technical-skills)** · **[Education](#-education)**
 
@@ -33,7 +33,7 @@ Bachelor of IT, Macquarie University: degree requirements completed, graduating 
 
 ## 👋 About
 
-- 🎓 Bachelor of IT, Macquarie University: degree requirements completed, graduation expected February 2027
+- 🎓 Bachelor of IT, Macquarie University: degree requirements completed in November 2026; expected graduation in February 2027
 - 🧩 Software Developer &amp; Co-Founder, Syllabus Sync
 - 🌐 Full-stack: Next.js, TypeScript, PostgreSQL, Supabase
 - 📱 Mobile: Flutter and Dart
@@ -55,6 +55,12 @@ Bachelor of IT, Macquarie University: degree requirements completed, graduating 
 ![Completed](https://img.shields.io/badge/Completed-6366f1?style=flat-square) ![Jul 2026 – Sep 2026](https://img.shields.io/badge/Jul_2026_–_Sep_2026-0f172a?style=flat-square)
 
 Contributed to internal software tools and computer vision review workflows in an established codebase, working on Python tooling, debugging and testing, with code reviews alongside engineers.
+
+### Syllabus Sync — Software Developer & Co-Founder
+
+![Dec 2025 – Present](https://img.shields.io/badge/Dec_2025_–_Present-0f172a?style=flat-square)
+
+Co-founded and co-develop a full-stack student platform for academic planning, working on frontend features, authentication, responsive interfaces, accessibility and automated tests with Next.js, TypeScript and Supabase. Selected for the Macquarie University Incubator in May 2026.
 
 ### SBR Group — Web Developer
 
@@ -84,7 +90,7 @@ Improved mobile responsiveness, usability and page performance on the company's 
 - Authentication with passkeys and TOTP-based MFA, PostgreSQL row-level security and rate limiting
 - Tested with Vitest and Playwright, with CI/CD through GitHub Actions and production on Cloudflare Workers
 - New registrations are currently closed
-- Works alongside [Sylla](https://sylla.syllabus-sync.app) for AI-assisted study and [Campus Navigation](https://github.com/leoalavi/campus-navigation) for wayfinding on mobile
+- Connected products: [Sylla](https://sylla.syllabus-sync.app), a study assistant in preview with live AI temporarily disabled, and [Campus Navigation](https://github.com/leoalavi/campus-navigation), a mobile wayfinding app in development
 
 [![Live Demo](https://img.shields.io/badge/Live_Demo-22c55e?style=for-the-badge&logo=cloudflare&logoColor=ffffff)](https://www.syllabus-sync.app)
 [![Repository](https://img.shields.io/badge/Repository-6366f1?style=for-the-badge&logo=github&logoColor=ffffff)](https://github.com/leoalavi/syllabus-sync)
@@ -102,7 +108,6 @@ Improved mobile responsiveness, usability and page performance on the company's 
 - Co-developed with Mohammad Raouf Abedini and launched on iOS and web
 - Supported real attendees during the live event
 - Built venue discovery and walking navigation workflows
-- Gathered real-world usability feedback during the event
 - 1,754 automated Flutter tests passing (December 2026)
 
 [![Live](https://img.shields.io/badge/Live-f59e0b?style=for-the-badge&logo=googlechrome&logoColor=030014)](https://aon.syllabus-sync.app)
@@ -122,7 +127,7 @@ Improved mobile responsiveness, usability and page performance on the company's 
 - Built a streaming chat interface with conversation history saved in the browser
 - Built early study tools for summaries, explanations, flashcards, quizzes and study plans, which currently run on a mock provider
 - Live AI functionality is temporarily disabled; the public demo returns clearly labelled preview replies
-- Designed to work as the AI study assistant for Syllabus Sync
+- Designed as the study assistant for Syllabus Sync, where it currently runs in preview mode
 - Additional study features are planned
 
 [![Live Demo](https://img.shields.io/badge/Live_Demo-0ea5e9?style=for-the-badge&logo=cloudflare&logoColor=ffffff)](https://sylla.syllabus-sync.app)
@@ -138,8 +143,9 @@ Improved mobile responsiveness, usability and page performance on the company's 
 
 ![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white) ![PyTorch](https://img.shields.io/badge/PyTorch-EE4C2C?style=flat-square&logo=pytorch&logoColor=white) ![Transformers](https://img.shields.io/badge/Transformers-FFD21E?style=flat-square&logo=huggingface&logoColor=0f172a) ![Gradio](https://img.shields.io/badge/Gradio-f59e0b?style=flat-square&logo=huggingface&logoColor=0f172a)
 
-- DINOv2 with a linear probe reached **97.47%** on the 10,000-image CIFAR-10 test set (single run), against 87.48% for the original ResNet-18
-- Zero-shot, linear-probe and fine-tuned results reported separately, with models selected on validation data only
+- DINOv2 with a linear probe reached **97.47%** on the 10,000-image CIFAR-10 test set (single run), against 87.59% for a ResNet-18 linear probe under the same new protocol
+- New experiments report zero-shot, linear-probe and fine-tuned results separately, with models selected on validation data only
+- The original April 2026 ResNet-18 result (87.48%) is kept as a historical baseline; it was selected on test accuracy, so it isn't directly comparable
 - Shared inference service, CLI and live demo, with Grad-CAM and attention-based explanations
 - 177 automated tests, run in GitHub Actions
 - Non-commercial model weights are kept out of the demo and the default service
@@ -212,7 +218,7 @@ Improved mobile responsiveness, usability and page performance on the company's 
 
 | Program | Institution | Studies completed |
 |:---|:---|:---|
-| **Bachelor of Information Technology**<br/>Majors: Artificial Intelligence; Web and Mobile Application Development<br/>WAM: 76/100 (Distinction) | Macquarie University | 2026: degree requirements completed<br/>Graduation expected February 2027 |
+| **Bachelor of Information Technology**<br/>Majors: Artificial Intelligence; Web and Mobile Application Development<br/>WAM: 76/100 (Distinction) | Macquarie University | Degree requirements completed in November 2026<br/>Expected graduation in February 2027 |
 | **Certificate IV in IT (Programming)** | TAFE NSW | 2023 |
 
 *Degree focus areas: software engineering, full-stack development, mobile applications, databases, data structures and algorithms, and applied AI.*
