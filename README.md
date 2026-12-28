@@ -4,9 +4,9 @@
 
 # Leo Alavi
 
-**Software Engineer | Full-Stack, AI &amp; Cloud | Macquarie University IT Graduate**
+**Software Engineer | Full-Stack, Applied AI &amp; Cloud | Bachelor of IT, Macquarie University – Degree Requirements Completed (Graduating Feb 2027)**
 
-[![Animated summary of Leo Alavi's role, tools, projects and degree](https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=700&size=20&duration=2800&pause=700&color=6366F1&center=true&vCenter=true&width=640&lines=Software+Engineer+%E2%80%94+Full-Stack%2C+AI+%26+Cloud;Co-Founder+%26+Developer+%E2%80%94+Syllabus+Sync;Next.js+%7C+TypeScript+%7C+Flutter+%7C+Python+%7C+PyTorch;Astronomy+Open+Night+2026+%E2%80%94+iOS+%26+Web;IT+Graduate+%E2%80%94+Macquarie+University)](https://git.io/typing-svg)
+[![Animated summary of Leo Alavi's role, tools, projects and degree](https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=700&size=20&duration=2800&pause=700&color=6366F1&center=true&vCenter=true&width=640&lines=Software+Engineer+%E2%80%94+Full-Stack%2C+AI+%26+Cloud;Co-Founder+%26+Developer+%E2%80%94+Syllabus+Sync;Next.js+%7C+TypeScript+%7C+Flutter+%7C+Python+%7C+PyTorch;Astronomy+Open+Night+2026+%E2%80%94+iOS+%26+Web;Bachelor+of+IT+%E2%80%94+Degree+Requirements+Completed)](https://git.io/typing-svg)
 
 </div>
 
@@ -37,7 +37,7 @@
 <tr>
 <td>
 <samp>
-🎓&nbsp;&nbsp;IT Graduate, Macquarie University<br/>
+🎓&nbsp;&nbsp;Bachelor of IT, Macquarie University: degree requirements completed, graduation expected February 2027<br/>
 💻&nbsp;&nbsp;Software Engineer: full-stack, AI and cloud<br/>
 🧩&nbsp;&nbsp;Co-Founder &amp; Software Developer, Syllabus Sync<br/>
 🌐&nbsp;&nbsp;Full-stack: Next.js, TypeScript, PostgreSQL, Supabase<br/>
@@ -145,7 +145,7 @@ Improved mobile responsiveness, usability and page performance on the company's 
 
 - Built a streaming chat interface with conversation history saved in the browser
 - Built early study tools for summaries, explanations, flashcards, quizzes and study plans, which currently run on a mock provider
-- Live AI chat is implemented but switched off in the public demo, which returns clearly labelled preview replies
+- Live AI functionality is temporarily disabled; the public demo returns clearly labelled preview replies
 - Designed to work as the AI study assistant for Syllabus Sync
 - Currently under active development, with additional study features planned
 
@@ -334,7 +334,7 @@ Improved mobile responsiveness, usability and page performance on the company's 
 
 | 🎓 Program | 🏛 Institution | 📅 Studies completed |
 |:---|:---|:---|
-| **Bachelor of Information Technology**<br/>Majors: Artificial Intelligence; Web and Mobile Application Development<br/>WAM: 76/100 (Distinction) | Macquarie University | 2026 |
+| **Bachelor of Information Technology**<br/>Majors: Artificial Intelligence; Web and Mobile Application Development<br/>WAM: 76/100 (Distinction) | Macquarie University | 2026: degree requirements completed<br/>Graduation expected February 2027 |
 | **Certificate IV in IT (Programming)** | TAFE NSW | 2023 |
 
 *Degree focus areas: software engineering, full-stack development, mobile applications, databases, data structures and algorithms, and applied AI.*
