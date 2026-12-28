@@ -192,7 +192,7 @@ Improved mobile responsiveness, usability and page performance on the company's 
 - FastAPI service and queue worker built on the S3, SQS and DynamoDB APIs, run locally with emulators
 - Idempotent processing with time-limited leases, retries and a dead-letter queue
 - Each PDF is parsed in a separate, restricted process
-- 168 automated tests passing (145 unit, 23 integration); all 60 documents completed in a local crash test
+- 177 automated tests passing (153 unit, 24 integration); all 60 documents completed in a local crash test
 - Not deployed to AWS and not connected to Sylla yet; both are planned
 
 <div align="center">
