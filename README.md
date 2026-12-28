@@ -276,6 +276,7 @@ Improved mobile responsiveness, usability and page performance on the company's 
 
 [![Git](https://skillicons.dev/icons?i=git&theme=dark)](https://git-scm.com)
 [![GitHub Actions](https://skillicons.dev/icons?i=githubactions&theme=dark)](https://github.com/features/actions)
+[![Docker](https://skillicons.dev/icons?i=docker&theme=dark)](https://www.docker.com)
 &nbsp;
 [![Vitest](https://img.shields.io/badge/Vitest-6366f1?style=for-the-badge&logo=vitest&logoColor=ffffff)](https://vitest.dev)
 [![Playwright](https://img.shields.io/badge/Playwright-22c55e?style=for-the-badge&logo=playwright&logoColor=ffffff)](https://playwright.dev)
